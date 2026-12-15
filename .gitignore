@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.venv/
+venv/
+
+# Environment variables (never commit real credentials)
+.env
+frontend/.env
+
+# Frontend dependencies & build outputs
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+
+# Local databases
+*.db
+*.sqlite
+*.sqlite3
+
+# Logs & generated data artifacts
+logs/*.log
+data/raw/
+data/processed/
+
