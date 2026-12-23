@@ -1,0 +1,4 @@
+model_name,is_primary,total_records,detected_anomalies,anomaly_rate_pct,raw_score_mean,raw_score_std,raw_score_min,raw_score_max,norm_score_mean,norm_score_p95,agreement_with_iforest_pct,kappa_vs_iforest,train_anomaly_rate_pct,eval_anomaly_rate_pct,forecast_anomaly_rate_pct,split_rate_drift_pct,m2_statistical_flag_overlap_pct,training_time_seconds
+IsolationForest,True,5328,297,5.57,-0.0594,0.0335,-0.1251,0.157,0.284,0.621,100.0,1.0,5.01,3.01,9.72,2.0,23.4,0.2632
+LocalOutlierFactor,False,5328,1116,20.95,-0.0609,0.3397,-0.2831,2.388,0.3442,1.0,79.22,0.1409,4.34,17.01,81.25,12.67,55.32,1.9787
+OneClassSVM,False,5328,1000,18.77,-1.7051,2.6563,-7.2387,7.7113,0.4929,1.0,83.46,0.2569,5.18,10.88,72.12,5.7,51.06,0.0454

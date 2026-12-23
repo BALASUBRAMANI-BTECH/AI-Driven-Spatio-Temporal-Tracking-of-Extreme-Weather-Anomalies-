@@ -1,0 +1,21 @@
+cluster_id,dataset_type,anomaly_count,unique_locations,locations_list,centroid_latitude,centroid_longitude,spatial_span_km,start_time,end_time,duration_hours,mean_anomaly_score,max_anomaly_score,dominant_severity,dominant_drivers
+CLU_0013,historical,96,4,"Bengaluru, Chennai, Coimbatore, Madurai",12.1241,78.581,427.43,2026-11-23T17:00:00Z,2026-11-25T23:00:00Z,54.0,0.8366,1.0,Normal,multivariate_statistical_pattern
+CLU_0012,historical,37,4,"Bengaluru, Chennai, Coimbatore, Madurai",11.4264,78.1536,427.43,2026-11-07T04:00:00Z,2026-11-08T13:00:00Z,33.0,0.7708,1.0,Normal,multivariate_statistical_pattern
+CLU_0014,historical,28,3,"Chennai, Coimbatore, Madurai",10.7661,78.0114,427.43,2026-11-26T10:00:00Z,2026-11-27T04:00:00Z,18.0,0.8423,1.0,Normal,multivariate_statistical_pattern
+CLU_0010,forecast,20,1,Delhi,28.6139,77.209,0.0,2026-12-11T08:00:00Z,2026-12-12T12:00:00Z,28.0,0.7078,0.947,Normal,abnormal_pressure
+CLU_0019,historical,17,4,"Bengaluru, Chennai, Coimbatore, Madurai",10.5401,78.2735,427.43,2026-12-02T03:00:00Z,2026-12-02T16:00:00Z,13.0,0.8304,1.0,Normal,multivariate_statistical_pattern
+CLU_0007,forecast,16,1,Bengaluru,12.9716,77.5946,0.0,2026-12-12T21:00:00Z,2026-12-13T13:00:00Z,16.0,0.6696,0.804,Moderate,abnormal_pressure
+CLU_0003,forecast,15,1,Bengaluru,12.9716,77.5946,0.0,2026-12-09T21:00:00Z,2026-12-10T14:00:00Z,17.0,0.658,0.7227,Normal,multivariate_statistical_pattern
+CLU_0008,forecast,12,1,Bengaluru,12.9716,77.5946,0.0,2026-12-13T21:00:00Z,2026-12-14T11:00:00Z,14.0,0.6937,0.8534,Moderate,"high_temperature, unusual_humidity, multivariate_combination"
+CLU_0002,forecast,11,1,Bengaluru,12.9716,77.5946,0.0,2026-12-08T21:00:00Z,2026-12-09T11:00:00Z,14.0,0.6731,0.7286,Normal,abnormal_pressure
+CLU_0011,forecast,9,1,Delhi,28.6139,77.209,0.0,2026-12-12T20:00:00Z,2026-12-13T04:00:00Z,8.0,0.6725,0.722,Normal,unusual_humidity
+CLU_0006,forecast,5,1,Bengaluru,12.9716,77.5946,0.0,2026-12-12T00:00:00Z,2026-12-12T08:00:00Z,8.0,0.6476,0.6667,Normal,"high_temperature, unusual_humidity, multivariate_combination"
+CLU_0017,historical,5,1,Coimbatore,11.0168,76.9558,0.0,2026-11-29T01:00:00Z,2026-11-29T05:00:00Z,4.0,0.6378,0.6444,Normal,abnormal_pressure
+CLU_0018,historical,4,1,Chennai,13.0827,80.2707,0.0,2026-12-01T07:00:00Z,2026-12-01T10:00:00Z,3.0,0.7242,0.8048,Normal,"unusual_rainfall, extreme_wind, multivariate_combination"
+CLU_0020,historical,4,1,Madurai,9.9252,78.1198,0.0,2026-12-03T06:00:00Z,2026-12-03T12:00:00Z,6.0,0.6612,0.6988,Normal,extreme_wind
+CLU_0016,historical,3,2,"Coimbatore, Madurai",10.2891,77.7318,175.87,2026-11-28T09:00:00Z,2026-11-28T18:00:00Z,9.0,0.6528,0.685,Normal,multivariate_statistical_pattern
+CLU_0005,forecast,3,1,Bengaluru,12.9716,77.5946,0.0,2026-12-11T05:00:00Z,2026-12-11T09:00:00Z,4.0,0.6505,0.6586,Normal,"high_temperature, unusual_humidity, multivariate_combination"
+CLU_0001,forecast,2,1,Bengaluru,12.9716,77.5946,0.0,2026-12-08T00:00:00Z,2026-12-08T01:00:00Z,1.0,0.6858,0.7166,Normal,multivariate_statistical_pattern
+CLU_0009,forecast,2,1,Delhi,28.6139,77.209,0.0,2026-12-08T00:00:00Z,2026-12-08T03:00:00Z,3.0,0.6535,0.6634,Normal,extreme_wind
+CLU_0004,forecast,2,1,Bengaluru,12.9716,77.5946,0.0,2026-12-10T21:00:00Z,2026-12-10T22:00:00Z,1.0,0.6505,0.6601,Normal,abnormal_pressure
+CLU_0015,historical,2,2,"Bengaluru, Chennai",13.0272,78.9326,290.17,2026-11-27T13:00:00Z,2026-11-27T19:00:00Z,6.0,0.6159,0.6183,Normal,multivariate_statistical_pattern

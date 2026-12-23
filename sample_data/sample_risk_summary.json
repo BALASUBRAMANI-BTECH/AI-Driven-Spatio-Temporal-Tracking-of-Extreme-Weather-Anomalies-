@@ -1,0 +1,154 @@
+{
+  "generated_at": "2026-12-08T15:38:46.999872+00:00",
+  "inputs": {
+    "module4_anomalies": "data/processed/detected_weather_anomalies.csv",
+    "module5_tracks": "data/processed/spatiotemporal/anomaly_tracks.csv",
+    "module6_forecast": "data/processed/forecast_analysis/forecast_anomalies.csv"
+  },
+  "alert_generation_stats": {
+    "created": 37,
+    "updated": 23,
+    "duplicates_prevented": 33
+  },
+  "database_summary": {
+    "total_assessed_records": 5328,
+    "active_alerts_count": 127,
+    "total_alerts_count": 127,
+    "risk_category_distribution": {
+      "Normal": 4416,
+      "Low": 696,
+      "Moderate": 158,
+      "High": 57,
+      "Extreme": 1
+    },
+    "alert_status_distribution": {
+      "Updated": 23,
+      "Active": 104
+    },
+    "by_location": [
+      {
+        "location_name": "Bengaluru",
+        "latitude": 12.9716,
+        "longitude": 77.5946,
+        "records": 888,
+        "max_risk_score": 81.0,
+        "mean_risk_score": 17.79,
+        "active_alerts": 34
+      },
+      {
+        "location_name": "Chennai",
+        "latitude": 13.0827,
+        "longitude": 80.2707,
+        "records": 888,
+        "max_risk_score": 72.8,
+        "mean_risk_score": 16.35,
+        "active_alerts": 25
+      },
+      {
+        "location_name": "Coimbatore",
+        "latitude": 11.0168,
+        "longitude": 76.9558,
+        "records": 888,
+        "max_risk_score": 62.83,
+        "mean_risk_score": 13.93,
+        "active_alerts": 15
+      },
+      {
+        "location_name": "Delhi",
+        "latitude": 28.6139,
+        "longitude": 77.209,
+        "records": 888,
+        "max_risk_score": 59.58,
+        "mean_risk_score": 15.51,
+        "active_alerts": 23
+      },
+      {
+        "location_name": "Madurai",
+        "latitude": 9.9252,
+        "longitude": 78.1198,
+        "records": 888,
+        "max_risk_score": 71.67,
+        "mean_risk_score": 15.71,
+        "active_alerts": 18
+      },
+      {
+        "location_name": "Mumbai",
+        "latitude": 19.076,
+        "longitude": 72.8777,
+        "records": 888,
+        "max_risk_score": 38.88,
+        "mean_risk_score": 12.19,
+        "active_alerts": 12
+      }
+    ],
+    "advisory_note": "Application risk scores (0-100) are advisory triage bands and do not represent calibrated probabilities or official meteorological warnings."
+  },
+  "methodology": {
+    "weights": {
+      "weather_threshold_max_pts": 40.0,
+      "ml_anomaly_max_pts": 25.0,
+      "duration_max_pts": 15.0,
+      "spatial_coverage_max_pts": 10.0,
+      "forecast_confidence_max_pts": 10.0,
+      "multi_hazard_bonus_per_domain": 5.0
+    },
+    "scoring_bands": {
+      "0-19": "Normal",
+      "20-39": "Low",
+      "40-59": "Moderate",
+      "60-79": "High",
+      "80-100": "Extreme"
+    },
+    "methodology_note": "Risk score (0-100) combines weather thresholds (40), ML anomaly score (25), track duration (15), spatial coverage (10), and forecast lead confidence (10). It is an application triage score, NOT a calibrated probability or official warning.",
+    "domain_thresholds": {
+      "temperature": {
+        "extreme_high_c": 45.0,
+        "high_high_c": 40.0,
+        "moderate_high_c": 36.0,
+        "extreme_low_c": 0.0,
+        "high_low_c": 4.0,
+        "moderate_low_c": 8.0,
+        "rapid_change_1h_c": 5.0,
+        "baseline_anomaly_moderate_c": 4.0,
+        "baseline_anomaly_high_c": 7.0,
+        "zscore_elevated": 2.0
+      },
+      "rainfall": {
+        "extreme_1h_mm": 50.0,
+        "high_1h_mm": 15.0,
+        "moderate_1h_mm": 7.5,
+        "extreme_24h_mm": 115.5,
+        "high_24h_mm": 64.5,
+        "moderate_24h_mm": 30.0,
+        "persistent_hours_moderate": 6,
+        "persistent_hours_high": 12,
+        "zscore_elevated": 2.0
+      },
+      "wind": {
+        "extreme_wind_kmh": 75.0,
+        "high_wind_kmh": 50.0,
+        "moderate_wind_kmh": 35.0,
+        "rapid_wind_change_kmh": 15.0,
+        "zscore_elevated": 2.0
+      },
+      "atmospheric": {
+        "extreme_pressure_zscore": -3.5,
+        "high_pressure_zscore": -2.5,
+        "moderate_pressure_zscore": -2.0,
+        "extreme_pressure_drop_3h_hpa": -6.0,
+        "high_pressure_drop_3h_hpa": -4.0,
+        "extreme_low_humidity_pct": 12.0,
+        "high_humidity_pct": 97.0,
+        "humidity_zscore_elevated": 2.5
+      }
+    }
+  },
+  "visualizations": {
+    "active_weather_alerts": "data/processed/risk_assessment/reports/active_weather_alerts.html",
+    "location_wise_risk_map": "data/processed/risk_assessment/reports/location_wise_risk_map.html",
+    "risk_severity_distribution": "data/processed/risk_assessment/reports/risk_severity_distribution.html",
+    "weather_event_category_distribution": "data/processed/risk_assessment/reports/weather_event_category_distribution.html",
+    "alert_history_timeline": "data/processed/risk_assessment/reports/alert_history_timeline.html",
+    "risk_score_trends": "data/processed/risk_assessment/reports/risk_score_trends.html"
+  }
+}

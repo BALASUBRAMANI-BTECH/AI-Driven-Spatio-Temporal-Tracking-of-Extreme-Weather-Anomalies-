@@ -1,0 +1,200 @@
+{
+  "generated_at": "2026-12-08T15:38:23.345993+00:00",
+  "source_input": "data/processed/extracted_weather_features.csv",
+  "primary_model": "IsolationForest",
+  "split_strategy": "chronological_historical_80_20_plus_unseen_forecast",
+  "train_samples": 3456,
+  "eval_samples": 864,
+  "forecast_samples": 1008,
+  "feature_count": 68,
+  "total_records": 5328,
+  "detected_anomalies_iforest": 297,
+  "anomaly_rate_pct": 5.57,
+  "meteorological_hazards_count": 185,
+  "severity_distribution": {
+    "Normal": 5091,
+    "Moderate": 190,
+    "Severe": 47
+  },
+  "anomaly_category_distribution": {
+    "Normal": 4892,
+    "Statistical_Benign": 199,
+    "Meteorological_Moderate": 138,
+    "Statistical_MultiModel_Anomaly": 52,
+    "Meteorological_Severe": 47
+  },
+  "by_location": [
+    {
+      "location_name": "Bengaluru",
+      "total_records": 888,
+      "ml_anomalies": 102,
+      "meteorological_hazards": 20,
+      "max_anomaly_score": 1.0
+    },
+    {
+      "location_name": "Chennai",
+      "total_records": 888,
+      "ml_anomalies": 55,
+      "meteorological_hazards": 9,
+      "max_anomaly_score": 1.0
+    },
+    {
+      "location_name": "Coimbatore",
+      "total_records": 888,
+      "ml_anomalies": 42,
+      "meteorological_hazards": 4,
+      "max_anomaly_score": 1.0
+    },
+    {
+      "location_name": "Delhi",
+      "total_records": 888,
+      "ml_anomalies": 33,
+      "meteorological_hazards": 92,
+      "max_anomaly_score": 0.9470492028757594
+    },
+    {
+      "location_name": "Madurai",
+      "total_records": 888,
+      "ml_anomalies": 65,
+      "meteorological_hazards": 27,
+      "max_anomaly_score": 1.0
+    },
+    {
+      "location_name": "Mumbai",
+      "total_records": 888,
+      "ml_anomalies": 0,
+      "meteorological_hazards": 33,
+      "max_anomaly_score": 0.5994249943567221
+    }
+  ],
+  "by_dataset_type": [
+    {
+      "dataset_type": "forecast",
+      "total_records": 1008,
+      "ml_anomalies": 98,
+      "meteorological_hazards": 101
+    },
+    {
+      "dataset_type": "historical",
+      "total_records": 4320,
+      "ml_anomalies": 199,
+      "meteorological_hazards": 84
+    }
+  ],
+  "model_comparison": [
+    {
+      "model_name": "IsolationForest",
+      "is_primary": true,
+      "total_records": 5328,
+      "detected_anomalies": 297,
+      "anomaly_rate_pct": 5.57,
+      "raw_score_mean": -0.0594,
+      "raw_score_std": 0.0335,
+      "raw_score_min": -0.1251,
+      "raw_score_max": 0.157,
+      "norm_score_mean": 0.284,
+      "norm_score_p95": 0.621,
+      "agreement_with_iforest_pct": 100.0,
+      "kappa_vs_iforest": 1.0,
+      "train_anomaly_rate_pct": 5.01,
+      "eval_anomaly_rate_pct": 3.01,
+      "forecast_anomaly_rate_pct": 9.72,
+      "split_rate_drift_pct": 2.0,
+      "m2_statistical_flag_overlap_pct": 23.4,
+      "training_time_seconds": 0.2632
+    },
+    {
+      "model_name": "LocalOutlierFactor",
+      "is_primary": false,
+      "total_records": 5328,
+      "detected_anomalies": 1116,
+      "anomaly_rate_pct": 20.95,
+      "raw_score_mean": -0.0609,
+      "raw_score_std": 0.3397,
+      "raw_score_min": -0.2831,
+      "raw_score_max": 2.388,
+      "norm_score_mean": 0.3442,
+      "norm_score_p95": 1.0,
+      "agreement_with_iforest_pct": 79.22,
+      "kappa_vs_iforest": 0.1409,
+      "train_anomaly_rate_pct": 4.34,
+      "eval_anomaly_rate_pct": 17.01,
+      "forecast_anomaly_rate_pct": 81.25,
+      "split_rate_drift_pct": 12.67,
+      "m2_statistical_flag_overlap_pct": 55.32,
+      "training_time_seconds": 1.9787
+    },
+    {
+      "model_name": "OneClassSVM",
+      "is_primary": false,
+      "total_records": 5328,
+      "detected_anomalies": 1000,
+      "anomaly_rate_pct": 18.77,
+      "raw_score_mean": -1.7051,
+      "raw_score_std": 2.6563,
+      "raw_score_min": -7.2387,
+      "raw_score_max": 7.7113,
+      "norm_score_mean": 0.4929,
+      "norm_score_p95": 1.0,
+      "agreement_with_iforest_pct": 83.46,
+      "kappa_vs_iforest": 0.2569,
+      "train_anomaly_rate_pct": 5.18,
+      "eval_anomaly_rate_pct": 10.88,
+      "forecast_anomaly_rate_pct": 72.12,
+      "split_rate_drift_pct": 5.7,
+      "m2_statistical_flag_overlap_pct": 51.06,
+      "training_time_seconds": 0.0454
+    }
+  ],
+  "severity_configuration": {
+    "severity_levels": [
+      "Normal",
+      "Moderate",
+      "Severe",
+      "Extreme"
+    ],
+    "thresholds": {
+      "extreme_temp_high_c": 45.0,
+      "severe_temp_high_c": 40.0,
+      "moderate_temp_high_c": 36.0,
+      "extreme_temp_low_c": 0.0,
+      "severe_temp_low_c": 4.0,
+      "moderate_temp_low_c": 7.0,
+      "extreme_precip_1h_mm": 50.0,
+      "severe_precip_1h_mm": 15.0,
+      "moderate_precip_1h_mm": 7.5,
+      "extreme_precip_24h_mm": 115.5,
+      "severe_precip_24h_mm": 64.5,
+      "moderate_precip_24h_mm": 30.0,
+      "extreme_wind_kmh": 75.0,
+      "severe_wind_kmh": 50.0,
+      "moderate_wind_kmh": 35.0,
+      "extreme_pressure_zscore": -3.5,
+      "severe_pressure_zscore": -2.5,
+      "extreme_pressure_drop_3h_hpa": -6.0,
+      "severe_pressure_drop_3h_hpa": -4.0,
+      "moderate_temp_anomaly_c": 4.0,
+      "severe_composite_zscore": 3.0,
+      "moderate_composite_zscore": 2.5
+    },
+    "policy_note": "ML statistical anomalies without physical meteorological hazard thresholds are labeled Normal/Statistical_Benign rather than automatically escalated to dangerous weather severity."
+  },
+  "saved_models": {
+    "isolation_forest": "models/anomaly_detection/isolation_forest.joblib",
+    "local_outlier_factor": "models/anomaly_detection/local_outlier_factor.joblib",
+    "one_class_svm": "models/anomaly_detection/one_class_svm.joblib",
+    "feature_preprocessor": "models/anomaly_detection/feature_preprocessor.joblib",
+    "anomaly_scorer": "models/anomaly_detection/anomaly_scorer.joblib",
+    "model_config": "models/anomaly_detection/model_config.json"
+  },
+  "visualizations": {
+    "normal_vs_anomaly_distribution": "data/processed/anomaly_reports/normal_vs_anomaly_distribution.png",
+    "temperature_anomaly_graph": "data/processed/anomaly_reports/temperature_anomaly_graph.png",
+    "rainfall_anomaly_graph": "data/processed/anomaly_reports/rainfall_anomaly_graph.png",
+    "wind_speed_anomaly_graph": "data/processed/anomaly_reports/wind_speed_anomaly_graph.png",
+    "anomaly_score_distribution": "data/processed/anomaly_reports/anomaly_score_distribution.png",
+    "model_comparison_chart": "data/processed/anomaly_reports/model_comparison_chart.png",
+    "geographical_anomaly_distribution": "data/processed/anomaly_reports/geographical_anomaly_distribution.png"
+  },
+  "evaluation_note": "No supervised ground-truth accuracy is claimed because unlabeled meteorological observations are evaluated via unsupervised score distributions, inter-model agreement, and split-rate stability."
+}

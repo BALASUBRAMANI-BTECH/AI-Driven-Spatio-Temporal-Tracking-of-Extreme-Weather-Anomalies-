@@ -1,0 +1,7 @@
+location_name,latitude,longitude,forecast_records,forecast_temp_mean_c,historical_temp_mean_c,historical_temp_std_c,temp_anomaly_mean_c,forecast_precip_total_mm,historical_precip_hourly_mean_mm,forecast_wind_mean_kmh,historical_wind_mean_kmh,wind_deviation_kmh,forecast_pressure_mean_hpa,historical_pressure_mean_hpa,pressure_deviation_hpa,baseline_status
+Bengaluru,12.9716,77.5946,168,22.97,22.98,3.4,-0.01,0.0,0.0367,9.29,9.46,-0.17,913.93,915.65,-1.72,sufficient_recent_baseline_limited_seasonal_climatology
+Chennai,13.0827,80.2707,168,25.88,27.31,1.88,-1.43,0.0,0.1094,8.21,11.78,-3.57,1011.48,1012.36,-0.89,sufficient_recent_baseline_limited_seasonal_climatology
+Coimbatore,11.0168,76.9558,168,24.97,25.86,2.65,-0.89,0.0,0.1003,9.85,8.65,1.2,964.29,965.75,-1.46,sufficient_recent_baseline_limited_seasonal_climatology
+Delhi,28.6139,77.209,168,16.68,20.03,4.04,-3.35,4.6,0.0,5.11,3.95,1.15,989.11,992.76,-3.64,sufficient_recent_baseline_limited_seasonal_climatology
+Madurai,9.9252,78.1198,168,26.12,27.56,2.79,-1.45,0.0,0.1788,9.58,9.18,0.41,996.04,997.2,-1.15,sufficient_recent_baseline_limited_seasonal_climatology
+Mumbai,19.076,72.8777,168,26.04,28.3,3.69,-2.26,0.0,0.0,7.82,7.25,0.57,1011.58,1013.51,-1.93,sufficient_recent_baseline_limited_seasonal_climatology
